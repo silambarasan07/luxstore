@@ -139,7 +139,7 @@ function CursorGlow() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/luxstore">
       <Layout />
     </BrowserRouter>
   )
